@@ -1,6 +1,6 @@
 Welcome to the dc-frontend wiki!
 
-the fastest way to create an Ethereum Smart contract
+the fastest way to build and deploy an Ethereum Smart contract
 
 Road Map:
 
